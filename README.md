@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/banner.svg" alt="mazino — glitch terminal banner" width="100%" />
+  <img src="./assets/banner.svg" alt="mazino — glitch moon logo with a terminal prompt" width="100%" />
 </p>
 
 <img align="right" src="./assets/mazino-penguin.png" alt="mazino's calm pixel penguin in a blue-trimmed hoodie" width="96" />
@@ -19,5 +19,5 @@ Currently focused on security research: learning how things break, and building 
 [Website ↗](https://devmoonpy.github.io/)
 
 ```text
-root@devmoonpy:~# _
+~# _
 ```
