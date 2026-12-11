@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 260" width="1000" height="260" role="img" aria-label="mazino — glitch terminal banner">
+  <title>mazino · devmoonpy</title>
+  <defs>
+    <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse">
+      <rect width="4" height="2" fill="#000000" opacity="0.35"/>
+    </pattern>
+    <linearGradient id="fade" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#2EC4B6" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#2EC4B6" stop-opacity="0.7"/>
+      <stop offset="1" stop-color="#2EC4B6" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="sliceA"><rect x="0" y="70" width="1000" height="22"/></clipPath>
+    <clipPath id="sliceB"><rect x="0" y="112" width="1000" height="14"/></clipPath>
+  </defs>
+  <style>
+    .mono { font-family: "JetBrains Mono", "Fira Code", Menlo, Consolas, "DejaVu Sans Mono", monospace; }
+    .big { font-size: 96px; font-weight: 700; letter-spacing: 6px; }
+    .red  { animation: jr 3.2s steps(1) infinite; }
+    .teal { animation: jt 3.2s steps(1) infinite; }
+    .sA { animation: sa 3.2s steps(1) infinite; }
+    .sB { animation: sb 3.2s steps(1) infinite; }
+    .cursor { animation: blink 1s steps(1) infinite; }
+    .sweep { animation: sweep 6s linear infinite; }
+    @keyframes jr { 0%,100% { transform: translate(0,0) } 46% { transform: translate(-4px,1px) } 48% { transform: translate(2px,-1px) } 50% { transform: translate(0,0) } 88% { transform: translate(-3px,0) } 89% { transform: translate(0,0) } }
+    @keyframes jt { 0%,100% { transform: translate(0,0) } 46% { transform: translate(4px,-1px) } 48% { transform: translate(-2px,1px) } 50% { transform: translate(0,0) } 88% { transform: translate(3px,0) } 89% { transform: translate(0,0) } }
+    @keyframes sa { 0%,100% { transform: translate(0,0); opacity: 0 } 46% { transform: translate(18px,0); opacity: 1 } 49% { transform: translate(-10px,0); opacity: 1 } 51% { opacity: 0 } }
+    @keyframes sb { 0%,100% { transform: translate(0,0); opacity: 0 } 87% { transform: translate(-24px,0); opacity: 1 } 90% { opacity: 0 } }
+    @keyframes blink { 0%,49% { opacity: 1 } 50%,100% { opacity: 0 } }
+    @keyframes sweep { 0% { transform: translateY(-20px) } 100% { transform: translateY(280px) } }
+  </style>
+
+  <!-- background -->
+  <rect width="1000" height="260" fill="#0B0B0D"/>
+  <rect x="12" y="12" width="976" height="236" fill="#141418" stroke="#2A2A30" stroke-width="1"/>
+
+  <!-- thin geometric lines -->
+  <g fill="none" stroke-width="1">
+    <polyline points="800,40 960,130 800,220" stroke="#6B6B73" opacity="0.55"/>
+    <polyline points="840,70 905,130 840,190" stroke="#2EC4B6" opacity="0.5"/>
+    <polygon points="700,52 742,30 742,74" stroke="#E2272F" opacity="0.6"/>
+    <line x1="40" y1="40" x2="250" y2="40" stroke="#2EC4B6" opacity="0.8"/>
+    <line x1="40" y1="222" x2="180" y2="222" stroke="#E2272F" opacity="0.9" stroke-width="2"/>
+    <line x1="620" y1="200" x2="960" y2="200" stroke="url(#fade)"/>
+  </g>
+
+  <!-- glitch wordmark: teal + red offset layers under the light text -->
+  <g class="mono big">
+    <text x="43" y="129" fill="#2EC4B6" opacity="0.85" class="teal">mazino</text>
+    <text x="37" y="127" fill="#E2272F" opacity="0.9" class="red">mazino</text>
+    <text x="40" y="128" fill="#D8D8D8">mazino</text>
+    <g clip-path="url(#sliceA)"><text x="40" y="128" fill="#E2272F" opacity="0" class="sA">mazino</text></g>
+    <g clip-path="url(#sliceB)"><text x="40" y="128" fill="#2EC4B6" opacity="0" class="sB">mazino</text></g>
+  </g>
+
+  <!-- side tags -->
+  <g class="mono" font-size="14" fill="#6B6B73">
+    <text x="470" y="78">// web · server · network security</text>
+    <text x="470" y="100">// status: <tspan fill="#2EC4B6">researching</tspan></text>
+  </g>
+
+  <!-- terminal prompt -->
+  <g class="mono" font-size="22">
+    <text x="40" y="186"><tspan fill="#E2272F">root@devmoonpy</tspan><tspan fill="#6B6B73">:</tspan><tspan fill="#2EC4B6">~</tspan><tspan fill="#D8D8D8"># whoami</tspan></text>
+    <rect x="364" y="168" width="12" height="22" fill="#D8D8D8" class="cursor"/>
+  </g>
+
+  <!-- scanlines + moving band -->
+  <rect width="1000" height="260" fill="url(#scan)"/>
+  <rect x="0" y="0" width="1000" height="10" fill="#D8D8D8" opacity="0.04" class="sweep"/>
+</svg>
