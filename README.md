@@ -2,7 +2,7 @@
   <img src="./assets/banner.svg" alt="mazino — glitch moon logo with a terminal prompt" width="100%" />
 </p>
 
-<img align="right" src="./assets/mazino-penguin.png" alt="mazino's calm pixel penguin in a blue-trimmed hoodie" width="96" />
+<img align="right" src="./assets/hacker.png" alt="mazino's glitch hooded hacker" width="96" />
 
 ### `> whoami`
 
